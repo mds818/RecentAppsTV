@@ -12,11 +12,15 @@ Choose a starting look, then adjust the details to suit your remote and your TV.
 
 ![Plex selected in Recent Apps with pinned groups and the green Neon background](docs/images/build213-plex-cover.png)
 
+[Watch the app-switching showcase](docs/media/build213-app-switching.mp4)
+
 ### Background Studio
 
 Preview generated styles and built-in images, adjust dimming, and save favourites.
 
 ![Background Studio with a live Neon preview and the generated style gallery](docs/images/build213-background-studio.png)
+
+[Watch the Background Studio tour](docs/media/build213-background-studio.mp4)
 
 ## Updates
 
