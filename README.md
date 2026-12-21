@@ -10,6 +10,8 @@ Choose a starting look, then adjust the details to suit your remote and your TV.
 
 ## What's new in 1.3.0
 
+### Pinned apps
+
 ![Plex selected in Recent Apps with pinned groups and the green Neon background](docs/images/build213-plex-cover.png)
 
 https://github.com/user-attachments/assets/05942883-7ce5-4b36-9e47-08f956ee8886
@@ -17,6 +19,8 @@ https://github.com/user-attachments/assets/05942883-7ce5-4b36-9e47-08f956ee8886
 ### Background Studio
 
 Preview generated styles and built-in images, adjust dimming, and save favourites.
+
+### Background Studio
 
 ![Background Studio with a live Neon preview and the generated style gallery](docs/images/build213-background-studio.png)
 
