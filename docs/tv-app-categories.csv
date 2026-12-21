@@ -1,0 +1,16 @@
+app,package_id,category,source
+Netflix,com.netflix.ninja,VIDEO,Built-in list
+YouTube,com.google.android.youtube.tv,VIDEO,Built-in list
+Prime Video,com.amazon.amazonvideo.livingroom,VIDEO,Built-in list
+Disney+,com.disney.disneyplus,VIDEO,Built-in list
+HBO Max,com.hbo.hbonow,VIDEO,Built-in list
+Max,com.wbd.stream,VIDEO,Built-in list
+Plex,com.plexapp.android,VIDEO,Built-in list
+Kodi,org.xbmc.kodi,VIDEO,Built-in list
+Spotify,com.spotify.tv.android,MUSIC,Built-in list
+YouTube Music,com.google.android.apps.youtube.music,MUSIC,Built-in list
+VLC,org.videolan.vlc,VIDEO,https://www.videolan.org/vlc/download-android.html
+SmartTube Beta,com.liskovsoft.smarttubetv.beta,VIDEO,https://github.com/yuliskov/SmartTube
+Viaplay,com.viaplay.android,VIDEO,https://play.google.com/store/apps/details?id=com.viaplay.android
+NRK TV,no.nrk.tv,VIDEO,https://play.google.com/store/apps/details?id=no.nrk.tv
+TV 2 Play Norway,no.tv2.sumo,VIDEO,https://play.google.com/store/apps/details?id=no.tv2.sumo
