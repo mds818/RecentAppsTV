@@ -4,9 +4,19 @@
 
 Choose a starting look, then adjust the details to suit your remote and your TV. Use it with **Usage Access alone**, or optionally connect **Porter / Shizuku** for actual task switching and closing.
 
-[**Download APK**](https://github.com/mds818/RecentAppsTV/releases/latest) · [**Watch the showcase**](#see-it-in-use) · [Getting started](#getting-started)
+[**Download APK**](https://github.com/mds818/RecentAppsTV/releases/latest) · [**See RecentAppsTV in use**](#see-it-in-use) · [Getting started](#getting-started)
 
 **Latest download: 1.2.0 · Build 58.** Review presets and saved/imported profiles before applying: readable current → profile values, compatibility filters and one-step Undo. Updates signed with the same key keep your settings.
+
+## Preview build 213
+
+![Plex selected in Recent Apps with pinned groups and the green Neon background](docs/images/build213-plex-cover.png)
+
+### Background Studio
+
+Preview generated styles and built-in images, adjust dimming, and save favourites.
+
+![Background Studio with a live Neon preview and the generated style gallery](docs/images/build213-background-studio.png)
 
 ## Updates
 
