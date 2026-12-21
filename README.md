@@ -20,7 +20,7 @@ Preview generated styles and built-in images, adjust dimming, and save favourite
 
 ![Background Studio with a live Neon preview and the generated style gallery](docs/images/build213-background-studio.png)
 
-https://github.com/user-attachments/assets/659acf0f-400e-4c34-8390-b7010a95acd7
+[Watch the background previews](https://github.com/mds818/RecentAppsTV/releases/download/v1.3.0/RecentAppsTV-background-studio.mp4)
 
 ## Updates
 
