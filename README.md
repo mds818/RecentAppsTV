@@ -12,7 +12,7 @@ Choose a starting look, then adjust the details to suit your remote and your TV.
 
 ![Plex selected in Recent Apps with pinned groups and the green Neon background](docs/images/build213-plex-cover.png)
 
-https://github.com/user-attachments/assets/0b118e4f-cb7a-4e1e-a873-f9beb2676366
+https://github.com/user-attachments/assets/05942883-7ce5-4b36-9e47-08f956ee8886
 
 ### Background Studio
 
