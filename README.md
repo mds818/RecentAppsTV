@@ -8,7 +8,7 @@ Choose a starting look, then adjust the details to suit your remote and your TV.
 
 **Latest download: 1.2.0 · Build 58.** Review presets and saved/imported profiles before applying: readable current → profile values, compatibility filters and one-step Undo. Updates signed with the same key keep your settings.
 
-## Preview build 213
+## Preview 1.3.0
 
 ![Plex selected in Recent Apps with pinned groups and the green Neon background](docs/images/build213-plex-cover.png)
 
